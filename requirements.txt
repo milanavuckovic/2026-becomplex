@@ -1,0 +1,6 @@
+earthkit-data>=1.0.0rc0
+xarray
+jupyterlab
+ecmwf-api-client
+cdsapi>=0.7.7
+ecmwf-opendata
